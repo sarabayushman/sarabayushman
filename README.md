@@ -1,4 +1,4 @@
-# Hi, I'm Ayushman 👋
+# Hello! I'm Ayushman.
 
 **Student • Future Robotics & AI Engineer • Focused in building impactful systems which interact with real world.**
 
