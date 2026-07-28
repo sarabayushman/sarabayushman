@@ -10,10 +10,10 @@ My long-term goal is to start in **Computer Science (AI/ML)** and eventually spe
 
 ## Currently
 
-- 📚 Preparing for entrance exams while exploring technology at my own pace
-- 🧠 Learning **DSA, Operating Systems, and System Design**
-- ⚙️ Building projects to understand full-stack development, AI, and embedded systems
-- 🤖 Working toward a future in robotics software engineering
+- Preparing for entrance exams while exploring technology at my own pace
+- Learning **DSA, Operating Systems, and System Design**
+- Building projects to understand full-stack development, AI, and embedded systems
+- Working toward a future in robotics software engineering
 
 ---
 
@@ -40,7 +40,7 @@ My long-term goal is to start in **Computer Science (AI/ML)** and eventually spe
 
 # Projects
 
-### 🚀 Invodex
+### Invodex
 A full-stack sales management platform built for small and medium businesses in India.
 
 Features include:
@@ -53,7 +53,7 @@ Features include:
 
 ---
 
-### 🧠 Tangent
+### Tangent
 A hover-activated Windows sidebar designed to stay out of your way while keeping AI within reach.
 
 Features include:
@@ -66,7 +66,7 @@ The idea is simple: reduce context switching without cluttering the desktop.
 
 ---
 
-### 📅 Drop
+### Drop
 An AI-first, burnout-aware scheduling system.
 
 Instead of only organizing tasks, Drop plans and continuously reschedules them based on:
@@ -80,7 +80,7 @@ Designed for students, professionals, and teams who need plans that adapt instea
 
 ---
 
-### 🤖 School Robotics Project
+### School Robotics Project
 My first robotics project, built during a Class 9 school exhibition.
 
 Built using:
