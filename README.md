@@ -1,96 +1,127 @@
-# Ayushman Sarab
+# Hi, I'm Ayushman 👋
 
-**Class 12 Student • Robotics & Coding Beginner**
+**Student • Future Robotics & AI Engineer • Building software today to understand intelligent systems tomorrow.**
 
-I’m a Class 12 student learning robotics, embedded systems, and programming by building small but real projects. I’m early in the journey, curious, and focused on understanding how software and hardware work together. I’m deeply fascinated by technology.
+I'm a Class 12 student exploring computer science from the ground up. Right now I'm learning the fundamentals, building projects that genuinely interest me, and trying to understand how software, AI, and hardware come together.
 
+My long-term goal is to start in **Computer Science (AI/ML)** and eventually specialize in **robotics software and intelligent autonomous systems**.
 
+---
 
-## 🧠 About Me
+## Currently
 
-* Class 12 student, exploring **robotics and computer systems**
+- 📚 Preparing for entrance exams while exploring technology at my own pace
+- 🧠 Learning **DSA, Operating Systems, and System Design**
+- ⚙️ Building projects to understand full-stack development, AI, and embedded systems
+- 🤖 Working toward a future in robotics software engineering
 
-* Beginner-level experience in **embedded programming and Python**
+---
 
-* I learn best by **experimenting, breaking things, and fixing them**
+## Tech Stack
 
-* Interested in how operating systems, automation, and robots actually work
+**Languages**
+- Python (primary)
+- C++ (beginner)
+- JavaScript
+- HTML
+- CSS
 
+**Frameworks & Technologies**
+- React (beginner)
+- Git & GitHub
 
+**Currently Learning**
+- Data Structures & Algorithms
+- Operating Systems
+- System Design
+- AI/ML fundamentals
 
-## 🔧 Skills (Learning Stage)
+---
 
-**Programming**
+# Projects
 
-* Python ★★★★☆ (4/5)
-* MicroPython ★★★☆☆ (3/5)
-* JavaScript ★★★☆☆ (3/5)
-* HTML ★★★★☆½ (4.5/5)
-* CSS ★★★★☆ (4/5)
+### 🚀 Invodex
+A full-stack sales management platform built for small and medium businesses in India.
 
-**Hardware & Embedded (Beginner)**
+Features include:
+- Inventory & customer management
+- GST-compliant invoice generation
+- Automated payment reminders
+- AI-powered business insights
 
-* Raspberry Pi Pico
-* Experience with motors and motor drivers (L298N)
-* LCDs, LEDs, and buzzers
+> Built to understand how real-world business software is designed from frontend to backend.
 
-**Concepts**
+---
 
-* Client–server basics
-* Task scheduling (basic understanding of operating systems)
-* GPIO, PWM, serial communication
-* Basic web development concepts (frontend, DOM, requests)
+### 🧠 Tangent
+A hover-activated Windows sidebar designed to stay out of your way while keeping AI within reach.
 
-**Tools**
+Features include:
+- AI chatbot
+- Autonomous agents
+- On-screen visual search
+- Temporary file dock
 
-* Git & GitHub (learning)
+The idea is simple: reduce context switching without cluttering the desktop.
 
+---
 
+### 📅 Drop
+An AI-first, burnout-aware scheduling system.
 
-## 🚀 Highlighting Projects
+Instead of only organizing tasks, Drop plans and continuously reschedules them based on:
+- urgency
+- importance
+- deadlines
+- available time
+- energy levels
 
-### **School Robotics Project (Class 9 Exhibition)**
+Designed for students, professionals, and teams who need plans that adapt instead of breaking.
 
-A beginner robotics project focused on learning hardware–software integration.
+---
 
-* Raspberry Pi Pico–based robot
-* LCD display, motors, LEDs, speaker
-* Python used for server-side logic
-* MicroPython used on the microcontroller
-* Learned modular wiring, debugging, and system flow
+### 🤖 School Robotics Project
+My first robotics project, built during a Class 9 school exhibition.
 
-## 💡 Currently Understanding...
+Built using:
+- Raspberry Pi Pico
+- MicroPython
+- Motors & motor drivers
+- LCD display
+- LEDs and buzzer
 
-### **M**icron-OS (Learning Project)
+This project introduced me to embedded programming, debugging hardware, and the interaction between software and electronics.
 
-An experimental project to understand multitasking on microcontrollers.
+---
 
-* Exploring dual-core usage on Raspberry Pi Pico
-* Learning async programming concepts
-* Not production-ready, purely educational
+## Learning Next
 
+I'm currently focused on building strong fundamentals before chasing advanced topics.
 
+Current roadmap:
 
-## 📈 Currently Learning
+- Data Structures & Algorithms
+- Operating Systems
+- System Design
+- Full-stack development
+- AI / Machine Learning
+- Robotics software & embedded systems
 
-* Better Python fundamentals
-* Embedded systems basics
-* Beginner OS concepts
-* Writing cleaner, more readable code
+---
 
+## What You'll Find Here
 
+Most repositories here are learning projects.
 
-## 🎯 Goal
+Some are complete, some are experiments, and some exist purely because I wanted to understand *how something works*. I care more about learning the underlying concepts than collecting finished projects.
 
-To become genuinely good at robotics and systems engineering over time, starting from fundamentals and building upward.
+---
 
+## Connect
 
+- LinkedIn: https://www.linkedin.com/in/ayushman-sarab-2294b634a/
+- LeetCode: https://leetcode.com/u/sarabayushman/
 
-## 📫 Connect
+---
 
-* LinkedIn: [www.linkedin.com/in/ayushman-sarab-2294b634a/](https://www.linkedin.com/in/ayushman-sarab-2294b634a/)
-* leetcode: [leetcode.com/u/sarabayushman/](https://leetcode.com/u/sarabayushman/)
-
-
-
-*Learning in public. One project at a time.*
+> *Learning in public. Building one project at a time.*
