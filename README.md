@@ -1,6 +1,6 @@
 # Hi, I'm Ayushman 👋
 
-**Student • Future Robotics & AI Engineer • Building software today to understand intelligent systems tomorrow.**
+**Student • Future Robotics & AI Engineer • Focused in building impactful systems which interact with real world.**
 
 I'm a Class 12 student exploring computer science from the ground up. Right now I'm learning the fundamentals, building projects that genuinely interest me, and trying to understand how software, AI, and hardware come together.
 
