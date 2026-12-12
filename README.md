@@ -1,111 +1,22 @@
-# Hello! I'm Ayushman.
+# Hey, I'm Ayushman.
+Student interested in software, hardware, and the space where they meet.
+I spend most of my time experimenting with code, building side projects, and figuring out how things work. Lately, I've been getting more into robotics, embedded systems, and AI.
 
-**Student • Future Robotics & AI Engineer • Focused in building impactful systems which interact with real world.**
+### Tech
 
-I'm a Class 12 student exploring computer science from the ground up. Right now I'm learning the fundamentals, building projects that genuinely interest me, and trying to understand how software, AI, and hardware come together.
+- **Languages:** Python, C/C++ 
+- **Web:** ReactJS, HTML, CSS
+- **Hardware:** Raspberry Pi Pico + MicroPython
 
-My long-term goal is to start in **Computer Science (AI/ML)** and eventually specialize in **robotics software and intelligent autonomous systems**.
+### Some Things I've been Building
 
----
+- **Invodex:** A business management platform with invoicing, inventory, and AI-powered insights.
+- **Tangent:** An experimental AI-powered sidebar for Windows.
+- **School Robot:** A voice-controlled robot built using Raspberry Pi Pico and MicroPython.
 
-## Currently
+### Currently Exploring
 
-- Preparing for entrance exams while exploring technology at my own pace
-- Learning **DSA, Operating Systems, and System Design**
-- Building projects to understand full-stack development, AI, and embedded systems
-- Working toward a future in robotics software engineering
-
----
-
-## Tech Stack
-
-**Languages**
-- Python (primary)
-- C++ (beginner)
-- JavaScript
-- HTML
-- CSS
-
-**Frameworks & Technologies**
-- React (beginner)
-- Git & GitHub
-
-**Currently Learning**
-- Data Structures & Algorithms
-- Operating Systems
-- System Design
-- AI/ML fundamentals
-
----
-
-# Projects
-
-### Invodex
-A full-stack sales management platform built for small and medium businesses in India.
-
-Features include:
-- Inventory & customer management
-- GST-compliant invoice generation
-- Automated payment reminders
-- AI-powered business insights
-
-> Built to understand how real-world business software is designed from frontend to backend.
-
----
-
-### Tangent
-A hover-activated Windows sidebar designed to stay out of your way while keeping AI within reach.
-
-Features include:
-- AI chatbot
-- Autonomous agents
-- On-screen visual search
-- Temporary file dock
-
-The idea is simple: reduce context switching without cluttering the desktop.
-
----
-
-### Drop
-An AI-first, burnout-aware scheduling system.
-
-Instead of only organizing tasks, Drop plans and continuously reschedules them based on:
-- urgency
-- importance
-- deadlines
-- available time
-- energy levels
-
-Designed for students, professionals, and teams who need plans that adapt instead of breaking.
-
----
-
-### School Robotics Project
-My first robotics project, built during a Class 9 school exhibition.
-
-Built using:
-- Raspberry Pi Pico
-- MicroPython
-- Motors & motor drivers
-- LCD display
-- LEDs and buzzer
-
-This project introduced me to embedded programming, debugging hardware, and the interaction between software and electronics.
-
----
-
-## Learning Next
-
-I'm currently focused on building strong fundamentals before chasing advanced topics.
-
-Current roadmap:
-
-- Data Structures & Algorithms
-- Operating Systems
-- System Design
-- Full-stack development
-- AI / Machine Learning
-- Robotics software & embedded systems
+DSA, operating systems, embedded systems, and robotics.
 
 ---
 
