@@ -29,7 +29,7 @@ Some are complete, some are experiments, and some exist purely because I wanted 
 ---
 
 ## Connect
-
+- Email: sarabayushman@gmail.com
 - LinkedIn: https://www.linkedin.com/in/ayushman-sarab-2294b634a/
 - LeetCode: https://leetcode.com/u/sarabayushman/
 
